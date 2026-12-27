@@ -1,5 +1,6 @@
 # Realtime Non-Invasive BCI repository
-## None of the files mentioned in the README containing data are made publicly available.
+Isabelle Koops, Maria Stateva & Vasilija Dolamic
+## None of the files mentioned in the README containing data are made publicly available
 
 
 ## Pipeline
@@ -60,9 +61,6 @@ For the Bandpass filter we use a delay size of 30 samples to minimize latency wh
 
 Regarding the windowing, we kept the default 250 size with 62 steps as opting for a bigger window was not worth it considering our data and a smaller window was not necessary given our latencies/initial delay. The smoothing value was set to 0.5 as the transition were
 not too harsh given the probabilities we had. Lastly, if you want to enable feature and/or eeg stream visualisation, please set the corresponding section to "yes".
-
-
-
 
 
 
