@@ -6,7 +6,12 @@ import time
 import numpy as np
 from pylsl import StreamInfo, StreamOutlet
 
-info = StreamInfo("SimEEG", "EEG", 8, 250, "float32")
+info = StreamInfo("SimEEG",
+                  "EEG",
+                  8,
+                  250,
+                  "float32")
+
 outlet = StreamOutlet(info)
 
 while True:

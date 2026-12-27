@@ -12,5 +12,5 @@ class OnlineLDA:
     def predict(self, x):
         if not self.trained:
             return None
-        return int(self.model.predict([x])[0])
 
+        return int(self.model.predict([x])[0])

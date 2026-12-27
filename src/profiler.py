@@ -1,5 +1,6 @@
 import time
 
+"""Profiler to keep track of the latency within the system."""
 class Profiler:
     def __init__(self):
         self.times = {}
